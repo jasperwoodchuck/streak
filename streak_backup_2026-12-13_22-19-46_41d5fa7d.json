@@ -1,0 +1,740 @@
+{
+  "app": "streak",
+  "version": 2,
+  "exportedAt": "2026-12-13T22:19:46.168005",
+  "device": "41d5fa7d",
+  "changes": {},
+  "deleted": {},
+  "cleared": {},
+  "days": {},
+  "habits": [
+    {
+      "id": "11cfc351-979c-4854-8777-4cf97e63bd9e",
+      "name": "Legs Day",
+      "icon": "flame",
+      "category": "Fitness",
+      "description": "",
+      "color": 4286501665,
+      "order": 3,
+      "numberOfCompletionsPerDay": 1.0,
+      "completions": {},
+      "interval": 3,
+      "targetFrequency": 1,
+      "scheduleWeekdays": [
+        3
+      ],
+      "scheduleEvery": 2,
+      "scheduleUnit": 0,
+      "reminders": [],
+      "coverPath": "",
+      "coverClarity": 100,
+      "createdAt": "2026-11-10T00:29:54.163071",
+      "kind": 0,
+      "dailyCost": 0.0,
+      "unitLabel": "",
+      "incrementAmount": 1.0,
+      "quantKind": 0,
+      "bookCoverPath": "",
+      "focusMinutes": 25,
+      "focusBreakMinutes": 0,
+      "focusOnly": false,
+      "tracking": false,
+      "anyAmount": false,
+      "anySteps": false,
+      "stepsNeeded": 1,
+      "difficulty": 0,
+      "startMinute": -1,
+      "durationMinutes": 0,
+      "substeps": [],
+      "vacations": [],
+      "restDays": [],
+      "archivedAt": "2026-11-10T00:30:06.881567"
+    },
+    {
+      "id": "6d42f3de-4f3c-4a70-a770-22bdd275ce1b",
+      "name": "Pull Day",
+      "icon": "flame",
+      "category": "Fitness",
+      "description": "",
+      "color": 4286501665,
+      "order": 2,
+      "numberOfCompletionsPerDay": 1.0,
+      "completions": {},
+      "interval": 3,
+      "targetFrequency": 1,
+      "scheduleWeekdays": [
+        2,
+        6
+      ],
+      "scheduleEvery": 2,
+      "scheduleUnit": 0,
+      "reminders": [],
+      "coverPath": "",
+      "coverClarity": 100,
+      "createdAt": "2026-11-10T00:28:37.594304",
+      "kind": 0,
+      "dailyCost": 0.0,
+      "unitLabel": "",
+      "incrementAmount": 1.0,
+      "quantKind": 0,
+      "bookCoverPath": "",
+      "focusMinutes": 25,
+      "focusBreakMinutes": 0,
+      "focusOnly": false,
+      "tracking": false,
+      "anyAmount": false,
+      "anySteps": false,
+      "stepsNeeded": 1,
+      "difficulty": 0,
+      "startMinute": -1,
+      "durationMinutes": 0,
+      "substeps": [],
+      "vacations": [],
+      "restDays": [],
+      "archivedAt": "2026-11-10T00:30:04.356321"
+    },
+    {
+      "id": "8f59da8f-d416-4459-9a7a-43132143ffb3",
+      "name": "Push Day",
+      "icon": "flame",
+      "category": "Fitness",
+      "description": "12x3 Pushup",
+      "color": 4278221567,
+      "order": 1,
+      "numberOfCompletionsPerDay": 1.0,
+      "completions": {
+        "09-11-2026": {
+          "date": "09-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 25,
+          "marks": [
+            1405
+          ]
+        },
+        "16-11-2026": {
+          "date": "16-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 12,
+          "minute": 1,
+          "marks": [
+            721
+          ]
+        }
+      },
+      "interval": 3,
+      "targetFrequency": 1,
+      "scheduleWeekdays": [
+        1,
+        5
+      ],
+      "scheduleEvery": 2,
+      "scheduleUnit": 0,
+      "reminders": [],
+      "coverPath": "",
+      "coverClarity": 100,
+      "createdAt": "2026-11-10T00:26:46.735674",
+      "kind": 0,
+      "dailyCost": 0.0,
+      "unitLabel": "",
+      "incrementAmount": 1.0,
+      "quantKind": 0,
+      "bookCoverPath": "",
+      "focusMinutes": 25,
+      "focusBreakMinutes": 0,
+      "focusOnly": false,
+      "tracking": false,
+      "anyAmount": false,
+      "anySteps": false,
+      "stepsNeeded": 1,
+      "difficulty": 0,
+      "startMinute": -1,
+      "durationMinutes": 0,
+      "substeps": [],
+      "vacations": [],
+      "restDays": [],
+      "archivedAt": "2026-12-13T21:38:16.740398"
+    },
+    {
+      "id": "9ff37e8d-6969-4809-a683-fe0e0b3f5c9c",
+      "name": "Clean?",
+      "icon": "timer",
+      "category": "",
+      "description": "",
+      "color": 4286331629,
+      "order": 1,
+      "numberOfCompletionsPerDay": 1.0,
+      "completions": {
+        "13-12-2026": {
+          "date": "13-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 21,
+          "minute": 47,
+          "marks": [
+            1307
+          ]
+        },
+        "12-12-2026": {
+          "date": "12-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 21,
+          "minute": 47,
+          "marks": [
+            1307
+          ]
+        }
+      },
+      "interval": 0,
+      "targetFrequency": 1,
+      "scheduleWeekdays": [
+        1,
+        3,
+        5
+      ],
+      "scheduleEvery": 2,
+      "scheduleUnit": 0,
+      "reminders": [],
+      "coverPath": "",
+      "coverClarity": 100,
+      "createdAt": "2026-12-13T19:47:06.817489",
+      "kind": 0,
+      "dailyCost": 0.0,
+      "unitLabel": "",
+      "incrementAmount": 1.0,
+      "quantKind": 0,
+      "bookCoverPath": "",
+      "focusMinutes": 25,
+      "focusBreakMinutes": 0,
+      "focusOnly": false,
+      "tracking": true,
+      "anyAmount": false,
+      "anySteps": false,
+      "stepsNeeded": 1,
+      "difficulty": 0,
+      "startMinute": -1,
+      "durationMinutes": 0,
+      "substeps": [],
+      "vacations": [],
+      "restDays": []
+    },
+    {
+      "id": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "name": "YouTube",
+      "icon": "monitor",
+      "category": "Productivity",
+      "description": "An non-negotiable hour of work",
+      "color": 4283979478,
+      "order": 0,
+      "numberOfCompletionsPerDay": 1.0,
+      "completions": {
+        "12-11-2026": {
+          "date": "12-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 0,
+          "minute": 20,
+          "marks": [
+            20
+          ]
+        },
+        "15-11-2026": {
+          "date": "15-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 25,
+          "marks": [
+            1405
+          ]
+        },
+        "20-11-2026": {
+          "date": "20-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 0,
+          "minute": 8,
+          "marks": [
+            8
+          ]
+        },
+        "21-11-2026": {
+          "date": "21-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 22,
+          "minute": 15,
+          "marks": [
+            1335
+          ]
+        },
+        "22-11-2026": {
+          "date": "22-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 45,
+          "marks": [
+            1425
+          ]
+        },
+        "24-11-2026": {
+          "date": "24-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 0,
+          "minute": 3,
+          "marks": [
+            3
+          ]
+        },
+        "25-11-2026": {
+          "date": "25-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 44,
+          "marks": [
+            1424
+          ]
+        },
+        "26-11-2026": {
+          "date": "26-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 14,
+          "marks": [
+            1394
+          ]
+        },
+        "27-11-2026": {
+          "date": "27-11-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 50,
+          "marks": [
+            1430
+          ]
+        },
+        "09-12-2026": {
+          "date": "09-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 16,
+          "minute": 26,
+          "marks": [
+            986
+          ]
+        },
+        "10-12-2026": {
+          "date": "10-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 11,
+          "marks": [
+            1391
+          ]
+        },
+        "11-12-2026": {
+          "date": "11-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 23,
+          "minute": 26,
+          "marks": [
+            1406
+          ]
+        },
+        "12-12-2026": {
+          "date": "12-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 20,
+          "minute": 41,
+          "marks": [
+            1241
+          ]
+        },
+        "13-12-2026": {
+          "date": "13-12-2026",
+          "numberOfCompletions": 1.0,
+          "hour": 15,
+          "minute": 27,
+          "marks": [
+            927
+          ]
+        }
+      },
+      "interval": 0,
+      "targetFrequency": 1,
+      "scheduleWeekdays": [
+        1,
+        3,
+        5
+      ],
+      "scheduleEvery": 2,
+      "scheduleUnit": 0,
+      "reminders": [
+        {
+          "id": "1ae77110-f00e-456f-8ba4-9f2a8fda8a35",
+          "hour": 18,
+          "minute": 0,
+          "selectedDays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "message": "",
+          "everyDays": 1,
+          "everyMinutes": 0,
+          "everyHours": 0,
+          "untilMinute": null,
+          "anchorEpochDay": null,
+          "snoozeMinutes": 15
+        }
+      ],
+      "coverPath": "",
+      "coverClarity": 100,
+      "createdAt": "2026-11-10T00:23:54.687902",
+      "kind": 0,
+      "dailyCost": 0.0,
+      "unitLabel": "",
+      "incrementAmount": 1.0,
+      "quantKind": 0,
+      "bookCoverPath": "",
+      "soundUri": "content://media/internal/audio/media/58",
+      "soundName": "Whisper",
+      "focusMinutes": 0,
+      "focusBreakMinutes": 0,
+      "focusOnly": true,
+      "tracking": false,
+      "anyAmount": false,
+      "anySteps": false,
+      "stepsNeeded": 1,
+      "difficulty": 0,
+      "startMinute": -1,
+      "durationMinutes": 0,
+      "substeps": [],
+      "vacations": [
+        {
+          "start": "2026-12-01T00:00:00.000",
+          "end": "2026-12-01T00:00:00.000"
+        },
+        {
+          "start": "2026-12-02T00:00:00.000",
+          "end": "2026-12-02T00:00:00.000"
+        },
+        {
+          "start": "2026-12-03T00:00:00.000",
+          "end": "2026-12-03T00:00:00.000"
+        },
+        {
+          "start": "2026-12-04T00:00:00.000",
+          "end": "2026-12-04T00:00:00.000"
+        },
+        {
+          "start": "2026-11-29T00:00:00.000",
+          "end": "2026-11-29T00:00:00.000"
+        },
+        {
+          "start": "2026-11-30T00:00:00.000",
+          "end": "2026-11-30T00:00:00.000"
+        },
+        {
+          "start": "2026-11-28T00:00:00.000",
+          "end": "2026-11-28T00:00:00.000"
+        }
+      ],
+      "restDays": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "seed-finance",
+      "name": "Finance",
+      "color": 4278241363,
+      "icon": "target",
+      "order": 0
+    },
+    {
+      "id": "seed-fitness",
+      "name": "Fitness",
+      "color": 4294939904,
+      "icon": "bolt",
+      "order": 0
+    },
+    {
+      "id": "seed-health",
+      "name": "Health",
+      "color": 4281648985,
+      "icon": "heart",
+      "order": 0
+    },
+    {
+      "id": "seed-learning",
+      "name": "Learning",
+      "color": 4286331629,
+      "icon": "book",
+      "order": 0
+    },
+    {
+      "id": "seed-mindfulness",
+      "name": "Mindfulness",
+      "color": 4284139770,
+      "icon": "brain",
+      "order": 0
+    },
+    {
+      "id": "seed-productivity",
+      "name": "Productivity",
+      "color": 4294953984,
+      "icon": "star",
+      "order": 0
+    }
+  ],
+  "notes": [],
+  "focus": [
+    {
+      "id": "132f3716-9858-4948-955d-190b48f2eecb",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 734,
+      "completed": false,
+      "startedAt": "2026-11-18T23:47:46.799999",
+      "span": 734,
+      "pauses": 2
+    },
+    {
+      "id": "132f3716-9858-4948-955d-190b48f2eecb-2",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 415,
+      "completed": false,
+      "startedAt": "2026-11-19T00:00:00.799999"
+    },
+    {
+      "id": "1e1f1cf9-6a36-4ea1-99c6-896cd86183a2",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-11-26T22:44:01.822856",
+      "span": 7503,
+      "pauses": 3
+    },
+    {
+      "id": "1fa8739b-848f-4d53-b2b8-b870aa8a15b6",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-12-11T23:26:58.762300",
+      "span": 1800
+    },
+    {
+      "id": "250293a8-228f-4291-8d38-19a4b1e7b760",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 2063,
+      "completed": true,
+      "startedAt": "2026-12-12T20:07:31.807780",
+      "span": 11217,
+      "pauses": 2
+    },
+    {
+      "id": "273ca964-8c8a-4667-8e07-83be1bcda33b",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 60,
+      "seconds": 3481,
+      "completed": true,
+      "startedAt": "2026-12-13T14:29:32.197231",
+      "span": 4678,
+      "pauses": 2
+    },
+    {
+      "id": "36b3a463-f611-4006-8b66-975102c7c52e",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 0,
+      "seconds": 1660,
+      "completed": true,
+      "startedAt": "2026-12-13T21:07:45.095026",
+      "span": 1666,
+      "pauses": 1
+    },
+    {
+      "id": "39d3524a-8550-40d1-9bd7-95ba8c5a10fd",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-11-15T22:55:30.442080",
+      "span": 1800
+    },
+    {
+      "id": "4472143a-6036-44bc-a0c2-4d4eeaf5e2e7",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-12-11T22:56:43.632743",
+      "span": 1800
+    },
+    {
+      "id": "4f5353b4-c62b-4729-a931-cece4ffee7c3",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-12-10T22:41:02.240668",
+      "span": 1800
+    },
+    {
+      "id": "61a56b24-2dec-4ff5-abba-646cc35bf2d7",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 564,
+      "completed": false,
+      "startedAt": "2026-11-11T23:50:36.869280",
+      "span": 564
+    },
+    {
+      "id": "61a56b24-2dec-4ff5-abba-646cc35bf2d7-2",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1236,
+      "completed": true,
+      "startedAt": "2026-11-12T00:00:00.869280"
+    },
+    {
+      "id": "705ebc5e-8000-4f2b-be5a-1a8b656410aa",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 60,
+      "seconds": 1258,
+      "completed": false,
+      "startedAt": "2026-11-10T23:27:17.208629",
+      "span": 8771,
+      "pauses": 4
+    },
+    {
+      "id": "948f6222-3e37-4308-904b-148bc8c4a2bc",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-11-25T23:14:38.784939",
+      "span": 1800
+    },
+    {
+      "id": "95470975-92c6-4131-a935-8ef8b1c77899",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 2617,
+      "completed": true,
+      "startedAt": "2026-11-21T21:31:27.508449",
+      "span": 3745,
+      "pauses": 2
+    },
+    {
+      "id": "aa5f1853-b8c7-4624-aa55-cc212afe39be",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-11-27T23:20:17.352644",
+      "span": 1800
+    },
+    {
+      "id": "ad28740b-5363-4b6f-bee5-707f04eb8f3a",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1800,
+      "completed": true,
+      "startedAt": "2026-11-12T00:21:17.703",
+      "span": 1800
+    },
+    {
+      "id": "af591cca-306c-4813-8322-c200f301c7fb",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 3600,
+      "completed": true,
+      "startedAt": "2026-12-09T15:26:00.581563",
+      "span": 17956,
+      "pauses": 2
+    },
+    {
+      "id": "b4ffe76e-04c1-4a44-a8c8-972dd0788f08",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 3610,
+      "completed": true,
+      "startedAt": "2026-11-22T22:44:56.661846",
+      "span": 4544,
+      "pauses": 3
+    },
+    {
+      "id": "bf93693a-c667-45b5-9bac-f561ef77cd70",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 1579,
+      "completed": false,
+      "startedAt": "2026-11-19T23:33:41.538872",
+      "span": 1579
+    },
+    {
+      "id": "bf93693a-c667-45b5-9bac-f561ef77cd70-2",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 486,
+      "completed": true,
+      "startedAt": "2026-11-20T00:00:00.538872"
+    },
+    {
+      "id": "cd29e950-0878-4ada-9d78-369b19e62f34",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 3127,
+      "completed": false,
+      "startedAt": "2026-11-23T23:07:53.252131",
+      "span": 3127,
+      "pauses": 2
+    },
+    {
+      "id": "cd29e950-0878-4ada-9d78-369b19e62f34-2",
+      "habitId": "a5ce1025-0d06-4a41-85f2-017d105a0557",
+      "targetMinutes": 30,
+      "seconds": 205,
+      "completed": true,
+      "startedAt": "2026-11-24T00:00:00.252131"
+    }
+  ],
+  "todos": [],
+  "todoTags": [],
+  "settings": {
+    "appBackground": 2,
+    "appStyle": 0,
+    "celebration": 1,
+    "checkSound": true,
+    "checkStyle": 0,
+    "colorTheme": "catppuccin",
+    "compactCards": false,
+    "dayCutoff": 2,
+    "focusAutoNext": false,
+    "focusClockStyle": 0,
+    "focusImage": "",
+    "focusLongBreak": 0,
+    "focusScene": 0,
+    "heatmapMode": 0,
+    "islandEnabled": false,
+    "islandOwned": [
+      "terracotta_pot__amber_1",
+      "pebbles_1",
+      "flower_pot__lilac_1",
+      "archway_7",
+      "pottery_jar_2"
+    ],
+    "islandSpent": 1050,
+    "notesEnabled": false,
+    "planContent": 0,
+    "todoPapers": false,
+    "planningEnabled": false,
+    "profileName": "Jasper",
+    "profilePhoto": "/data/user/0/com.streak.app/app_flutter/profile_1797178302350.jpg",
+    "readableCopy": false,
+    "themeMode": 0,
+    "trackingOption": true
+  }
+}
